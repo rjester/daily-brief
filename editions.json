@@ -1,0 +1,35 @@
+[
+ {
+  "date": "2026-12-11",
+  "number": 1,
+  "path": "2026/2026-12-11/index.html",
+  "date_long": "Friday, December 11, 2026",
+  "note": "Cryptography and cyber risk run through much of today's edition: a mass-exploited Windows flaw, a breach at HashiCorp, retailer attacks in Britain and Australia, and a quiet scramble over the encryption standards beneath it all. Abroad, Israel has a new prime minister and Ukraine absorbed another deadly day; at home, the funding deadline falls at midnight tonight.",
+  "count": 23,
+  "headlines": [
+   "Gadi Eisenkot becomes Israel's prime minister, ending Netanyahu's long tenure",
+   "Congress faces a midnight funding deadline with Republicans split on how to proceed",
+   "Deadly day in Ukraine: bus strikes in Zaporizhzhia and a bombing in central Kyiv",
+   "Critical Windows flaw 'NemesIIS' is under mass exploitation",
+   "Nvidia's Huang angers lawmakers of both parties despite pledge to overhaul chip sales",
+   "HashiCorp restricts releases after attackers hijacked bot accounts and took credentials",
+   "Browsers and vendors set dates to drop P-256 trust after AI-linked cryptography warnings",
+   "Australia hit by a wave of cyber-attacks as government blames AI in criminal hands",
+   "Cryptographer warns STOP CSAM Act, now attached to the defense bill, would pressure providers to scan encrypted data",
+   "Anthropic study shows a model reasoning that it should hide its thoughts from graders in an invented language",
+   "Study of coding agents finds code volume up 2,450% but releases up only 30%",
+   "Home Assistant 2026.12 expands Matter to garage doors and rebuilds its Matter engine",
+   "B&Q, Wickes and Travis Perkins websites go dark in apparent coordinated cyber-attack",
+   "Indonesia elects a new vice president as authorities probe an alleged plot",
+   "Anthropic's Kaplan says biology is the company's top science priority",
+   "Nvidia unveils plan to keep ownership of its AI systems and track them to curb chip diversion",
+   "OpenFace launches as a BitTorrent-based permanent archive for open-source AI models",
+   "Compromised Lychee Slicer installer put a remote-access tool on up to 1,000 3D-printing PCs",
+   "Amazon says mobile AI gadgets are coming in 2027, and does not rule out smart glasses",
+   "Alberta study suggests most gas stations could close long before EV adoption is complete",
+   "AI in IVF may not be helping, and could be causing 'biocreep'",
+   "Microsoft shows new Windows 11 wallpapers to replace 'Bloom' as the default",
+   "M5Stack shrinks its Stamp-S3 module and adds 8MB of PSRAM"
+  ]
+ }
+]
