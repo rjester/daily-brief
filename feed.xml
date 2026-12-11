@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>The Daily Brief</title>
+<subtitle>Researched, edited and delivered before breakfast</subtitle>
+<link href="https://rjester.github.io/daily-brief/feed.xml" rel="self"/><link href="https://rjester.github.io/daily-brief/"/>
+<id>https://rjester.github.io/daily-brief/</id><updated>2026-12-11T19:01:21Z</updated>
+<entry><title>The Daily Brief — Friday, December 11, 2026</title><link href="https://rjester.github.io/daily-brief/2026/2026-12-11/index.html"/><id>https://rjester.github.io/daily-brief/2026/2026-12-11/index.html</id><updated>2026-12-11T10:00:00Z</updated><summary type="text">Cryptography and cyber risk run through much of today's edition: a mass-exploited Windows flaw, a breach at HashiCorp, retailer attacks in Britain and Australia, and a quiet scramble over the encryption standards beneath it all. Abroad, Israel has a new prime minister and Ukraine absorbed another deadly day; at home, the funding deadline falls at midnight tonight.
+
+• Gadi Eisenkot becomes Israel's prime minister, ending Netanyahu's long tenure
+• Congress faces a midnight funding deadline with Republicans split on how to proceed
+• Deadly day in Ukraine: bus strikes in Zaporizhzhia and a bombing in central Kyiv
+• Critical Windows flaw 'NemesIIS' is under mass exploitation
+• Nvidia's Huang angers lawmakers of both parties despite pledge to overhaul chip sales
+• HashiCorp restricts releases after attackers hijacked bot accounts and took credentials
+• Browsers and vendors set dates to drop P-256 trust after AI-linked cryptography warnings
+• Australia hit by a wave of cyber-attacks as government blames AI in criminal hands</summary></entry>
+</feed>
