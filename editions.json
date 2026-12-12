@@ -1,5 +1,38 @@
 [
  {
+  "date": "2026-12-12",
+  "number": 2,
+  "path": "2026/2026-12-12/index.html",
+  "date_long": "Saturday, December 12, 2026",
+  "note": "Congress cleared the stopgap funding bill late Friday, ending the shutdown threat until March, while a large explosion near Belgrade and a fatal attack on a Milwaukee mosque dominate the overnight news. Watch for the final toll in Serbia, details of the proposed Ukraine ceasefires, and whether the run of consumer data breaches widens.",
+  "count": 23,
+  "headlines": [
+   "Huge blast at Serbian explosives factory injures hundreds near Belgrade",
+   "Senate passes stopgap funding bill 82-14, averting a shutdown until March 19",
+   "Gunman wearing swastika armour kills one at Milwaukee mosque before being shot dead",
+   "Russia and Ukraine signal support for Trump's Christmas and New Year ceasefires",
+   "OpenAI releases GPT-6.3 Astra; independent ranking puts Claude Fable 5.2 a point ahead",
+   "Ryanair and Jet2 passenger data exposed through payment provider breach",
+   "Congress extends block on White House plan to put political appointees over research grants",
+   "Millions of Americans locked out of Principal retirement accounts for nine days",
+   "Discord begins moving from Electron to a Rust-based client called Phoenix",
+   "Mozilla used an agent workflow built on GPT-6 Cyber to find 146 Firefox bugs in three weeks",
+   "Researcher shows a Baofeng DM-32 radio can be taken over by a single over-the-air packet",
+   "CDC now reports all 17 measles deaths states have counted this year",
+   "Peter Obi says he would serve one term as he seeks Nigeria's presidency again",
+   "Broadcom puts VMware knowledge-base articles behind entitlement-verified logins",
+   "NASA restores Voyager 1 telemetry by resetting its flight data computer",
+   "Eating-disorder helplines report callers whose habits were reinforced by AI chatbots",
+   "Review: AAEON's credit-card-sized UP WCL industrial board runs Ubuntu 26.04 but runs hot",
+   "AMD's $2,599 Spartan UltraScale+ kit targets post-quantum security in industrial and medical gear",
+   "Delivery-drone noise complaints to the FAA hit a record as services spread",
+   "Organ preservation advances could someday ease transplant shortages, MIT Technology Review says",
+   "AI100 panel's third report, 'AI Goes Mainstream', assesses the scaling era",
+   "Paper argues AI resume-screening audits are sensitive to evaluation design choices",
+   "Matic, maker of a well-reviewed robot vacuum, teases a housekeeping robot with arms"
+  ]
+ },
+ {
   "date": "2026-12-11",
   "number": 1,
   "path": "2026/2026-12-11/index.html",
