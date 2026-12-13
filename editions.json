@@ -1,5 +1,38 @@
 [
  {
+  "date": "2026-12-13",
+  "number": 3,
+  "path": "2026/2026-12-13/index.html",
+  "date_long": "Sunday, December 13, 2026",
+  "note": "The Serbian explosives-factory disaster dominates the weekend, with the toll now at 11 dead and more than 1,700 injured and sabotage not ruled out. Elsewhere, a UK evaluation of an open-weight Chinese model and an OpenAI math preprint are the AI items to watch, and Principal's retirement-account outage is still unresolved.",
+  "count": 23,
+  "headlines": [
+   "Serbia blast toll rises to 11 dead and more than 1,700 injured; sabotage not ruled out",
+   "UK AI Security Institute says open-weight Kimi K3.1 Pro matches Claude Mythos 5 on cyber ranges",
+   "Rallies in more than 80 US cities honour Jacky Liang, killed after a New York subway attack",
+   "Milwaukee mosque leaders say a 21-year-old volunteer guard died saving worshippers",
+   "Holiday ceasefires in Ukraine come with a prisoner swap, but not Christmas Day",
+   "Belgian prime minister De Wever resigns after months of budget deadlock",
+   "Woolworths shelves thin out as cyber-attack fallout hits supply chains",
+   "Microsoft's Web Install API lets websites offer one-click app installs in Edge and Chromium browsers",
+   "Principal retirement-account outage drags on with no restoration date",
+   "Ledger tells Bitcoin Taproot users to move funds after a flaw in older app versions",
+   "OpenAI posts a preprint on the abc conjecture; independent verification is not yet visible",
+   "oss-security post details MediaTek access-point driver flaws including a WPA2/WPA3 authentication bypass",
+   "Democrats will lead a majority of states in January as Republicans hold two Louisiana seats",
+   "Supreme Court justices question how third-country deportations are carried out",
+   "Google's SynthID Detector now reads C2PA content credentials",
+   "Video games can distract AI hacking agents, security firm Tracebit finds",
+   "OpenAI puts a median ChatGPT query at 0.33 watt-hours, but the numbers skip data-centre impact",
+   "WhatsApp rolls out on-device scam alerts",
+   "Meta's Muse Charm is a keychain AI assistant with its own 5G RedCap modem",
+   "Humanoid makers turn to solid-state batteries as a first market",
+   "A chip-scale quantum memory reaches about 90 percent efficiency",
+   "Radar-satellite firm Umbra now sells countries a custom space programme",
+   "A Python library lets a Raspberry Pi Zero W speak ESP-NOW to ESP32 boards"
+  ]
+ },
+ {
   "date": "2026-12-12",
   "number": 2,
   "path": "2026/2026-12-12/index.html",
