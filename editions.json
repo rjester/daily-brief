@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-12-14",
+  "number": 4,
+  "path": "2026/2026-12-14/index.html",
+  "date_long": "Monday, December 14, 2026",
+  "note": "The G20 opens in Miami with Putin on a video link and AI on the agenda, while a deadly earthquake in north-west China and an Azure outage that grounded flights in India share the front of the day. Watch for the Trump–Xi meeting and for the White House's hearing on the Fed's Lisa Cook.",
+  "count": 22,
+  "headlines": [
+   "G20 opens in Miami with Putin on a video link and Ukraine absent",
+   "Earthquake in Gansu, China, kills at least 62 as rescuers search in freezing weather",
+   "Israel's new cabinet approves a state commission of inquiry into October 7",
+   "White House holds an unusual 'hearing' on whether to fire Fed governor Lisa Cook",
+   "UK defence chief warns Russia will step up hybrid attacks on Europe in 2027",
+   "Drone attacks kill six soldiers in northern Colombia",
+   "Azure outage cancels more than 280 IndiGo flights in India",
+   "AJ Bell says customer data was accessed in a weekend cyber-attack",
+   "Google's Nano Banana 3 moves image models from generation to precise editing",
+   "Nigeria ranked world's second-deadliest conflict country after Ukraine",
+   "Germany attacks ICJ over Myanmar genocide ruling, citing exposure on Gaza arms",
+   "Google is buying bankrupt Spirit Airlines' corporate data to train AI",
+   "Early hands-on work shows GPT-6.3 Astra making animated video and 3D models through code",
+   "Paper audits whether AI-written Lean definitions capture what Fermat's Last Theorem formalisation means",
+   "G20 leaders press AI companies over unchecked growth and AI-enabled cyber-attacks",
+   "GeoShake T1 Pro earthquake sensor plans Matter, Zigbee and Home Assistant support",
+   "Zscaler: routers and cameras account for more than 93% of device-targeted IoT attacks",
+   "Doctors are paid to train AI clones of themselves for drug-company market research",
+   "A record 'Super El Niño' tests whether disease early-warning models can get ahead of outbreaks",
+   "Viral anti-Trump AI video account is run by a far-right merchandise brand, Wired finds",
+   "SunFounder's Pironman 5 Ultra puts a UPS inside a Raspberry Pi 5 case",
+   "Lab-grown meat starts appearing on restaurant menus, to questions and opposition"
+  ]
+ },
+ {
   "date": "2026-12-13",
   "number": 3,
   "path": "2026/2026-12-13/index.html",
