@@ -1,5 +1,38 @@
 [
  {
+  "date": "2026-12-15",
+  "number": 5,
+  "path": "2026/2026-12-15/index.html",
+  "date_long": "Tuesday, December 15, 2026",
+  "note": "The G20 in Miami dominates the front of the paper, with Putin's video address and a British row over how to describe the aims of the Ukraine war. Cyber-incidents run through the day: health-insurance sites in nine states, a Windows flaw still being exploited, and empty shelves in Australia. Watch for the Xi meeting and the Starship flight on Sunday.",
+  "count": 23,
+  "headlines": [
+   "Putin tells the G20 that Russia is open to peace, drawing a sharp response from European leaders",
+   "Cyber-incident takes health-insurance enrollment sites offline in nine states days before a deadline",
+   "Judge dismisses the classified-leak case against James Comey",
+   "Supreme Court leaves Ten Commandments school laws in place in Texas and Louisiana",
+   "NemesIIS attacks keep spreading, with dozens of US government sites reported compromised",
+   "OpenAI's Skydive lets ChatGPT operate a Mac more than 10 times faster than before",
+   "Burnham says UK Ukraine policy is unchanged after 'strategic defeat' remark draws fire",
+   "Venezuela's interim president pardons about 1,000 people charged over protests",
+   "UK regulator scraps its £9.1bn car-finance compensation scheme",
+   "Woolworths halts online shopping as cyber-attack empties shelves",
+   "Microsoft explains the 11-hour Azure outage but has not yet found its root cause",
+   "Kodiak runs driverless trucks for Ikea between Dallas and Houston",
+   "Google turns Gemini into a proactive agent with a continuous thread",
+   "OpenAI says it will not pursue full recursive self-improvement",
+   "Nvidia chip scandal widens: Super Micro lobbying and a Senate hearing for Lutnick",
+   "FCC will require valid FCC IDs on online marketplace listings from 2027",
+   "SpaceX targets Sunday for Starship Flight 16, with a booster catch in mind",
+   "Fujifilm warns owners off 'vibe-coded' custom camera firmware",
+   "Dean Ball floats insurance as a way to price the risk of losing control of AI agents",
+   "A $-class Orange Pi 4 Pro becomes a roughly 5-watt network AI accelerator",
+   "Robot founder argues imitation will not teach machines to move",
+   "Nature retracts a high-profile mouse study on base editing for a brain-linked gene",
+   "AGM Micro's AG32 pairs a 248 MHz RISC-V core with a small programmable-logic block"
+  ]
+ },
+ {
   "date": "2026-12-14",
   "number": 4,
   "path": "2026/2026-12-14/index.html",
