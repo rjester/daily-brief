@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-12-16",
+  "number": 6,
+  "path": "2026/2026-12-16/index.html",
+  "date_long": "Wednesday, December 16, 2026",
+  "note": "A Minnesota murder charge against a Border Patrol agent and the close of the Miami G20 lead the day, with the largest Russia-Ukraine prisoner swap of the war under way. Watch Thursday's Senate testimony from Commerce Secretary Lutnick, and the steady drumbeat of AI-assisted cyber-attacks that runs through the tech and world pages.",
+  "count": 22,
+  "headlines": [
+   "Minnesota charges Border Patrol agent with murder in the killing of Alex Pretti",
+   "Trump closes the G20 saying Putin wants a deal and Zelensky does not",
+   "Krebs: AI attack platforms are turning old technical debt into breaches",
+   "Russia and Ukraine begin the largest prisoner exchange of the war",
+   "Lutnick faces the Senate on Nvidia as scrutiny turns to a rare-earths deal",
+   "Woolworths says online shopping will not return until 2027",
+   "OpenAI shows a model-in-the-loop exploit that beat a conventional one against NGINX",
+   "Google makes Gemini's computer use free on the Mac, a day after OpenAI's Skydive",
+   "WLED is donated to the Open Home Foundation, and its creator joins full time",
+   "FDA approves the first multi-cancer blood test despite weak trial results",
+   "Trump to be questioned under oath next month in BBC defamation case",
+   "UK inflation holds at 3.6% ahead of the Bank of England's rate decision",
+   "Twenty-four states sue to block the CFTC's sports-betting rule",
+   "Wikipedia's hardware costs have tripled as AI data centres compete for chips",
+   "The New York Times signs an AI licensing deal with Google",
+   "OpenAI: the gap between typical and frontier firms in AI use has widened to 8.1 times",
+   "Google's Lyria 4 brings editing-style controls to AI music",
+   "New paper questions whether harder tasks make chain-of-thought easier to monitor",
+   "A launch crunch looms as SpaceX stops selling Falcon 9 rides beyond 2028",
+   "AI screening flags hundreds of papers whose 'data' came from random number generators",
+   "Sonocotta's ESP32 board turns analogue audio into a Home Assistant Sendspin stream",
+   "OnLogic adds fanless Wildcat Lake industrial and panel PCs"
+  ]
+ },
+ {
   "date": "2026-12-15",
   "number": 5,
   "path": "2026/2026-12-15/index.html",
