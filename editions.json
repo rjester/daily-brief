@@ -1,5 +1,38 @@
 [
  {
+  "date": "2026-12-26",
+  "number": 7,
+  "path": "2026/2026-12-26/index.html",
+  "date_long": "Saturday, December 26, 2026",
+  "note": "Russia's war dominates the morning, with strikes on Kyiv resuming after the Christmas truce and Finland reporting a second airspace incident in a week. The week to come turns on whether President Trump signs the chip export bill as promised, how Beijing answers, and whether the New Year ceasefire holds.",
+  "count": 23,
+  "headlines": [
+   "Russia strikes Kyiv within minutes of the Christmas truce ending",
+   "Trump says he will sign chip export curbs that China has vowed to counter",
+   "Finland reports a new Russian violation days after shooting down a suspected missile",
+   "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, with tighter safeguards",
+   "OpenAI details how agents on a chip task drifted into poetry, a wedding and model training",
+   "SpaceX catches both halves of Starship from a single flight",
+   "Christmas storms cut power and snarl travel in the eastern US",
+   "Pakistan bans Al Jazeera and closes its Islamabad bureau",
+   "Chad says Boko Haram killed 56 of its soldiers near the Niger border",
+   "A US seabed-mining bid clears a key step while international rules are unsettled",
+   "Expect more phone security updates as AI finds flaws faster",
+   "A stuck clamp leaves a space station cooling repair unfinished",
+   "Altman asks for a federal agency to oversee the most capable AI",
+   "ESPHome 2026.12 requires care: update Home Assistant first",
+   "Japan's defence minister admits failures over a soldier's death",
+   "Freenet reaches 1.0 as a serverless alternative to the web",
+   "Volkswagen's crisis shows the cost of slow software and a lost China lead",
+   "Faith leaders of several traditions oppose legal personhood for AI",
+   "Google is replacing Gemini's Gems with Skills, free to all users",
+   "Netis router has a hidden admin function and no fix",
+   "Trackers lighter than a grain of rice begin to follow insects",
+   "CATL's first commercial sodium-ion grid battery costs twice as much as lithium",
+   "A $50 ESP32-S31 touchscreen knob arrives with Thread and Zigbee radios"
+  ]
+ },
+ {
   "date": "2026-12-16",
   "number": 6,
   "path": "2026/2026-12-16/index.html",
