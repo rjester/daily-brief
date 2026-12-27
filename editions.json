@@ -1,5 +1,38 @@
 [
  {
+  "date": "2026-12-27",
+  "number": 8,
+  "path": "2026/2026-12-27/index.html",
+  "date_long": "Sunday, December 27, 2026",
+  "note": "Upheaval in Israel and Lebanon leads a busy Sunday, while Serbia votes and a strong nor'easter approaches the East Coast. Monday is the day to watch: the storm should peak, Sheikh Hasina says she will try to re-enter Bangladesh, and PaperCut patches are due.",
+  "count": 23,
+  "headlines": [
+   "Netanyahu supporters clash with police in Tel Aviv as the former leader vows more protests",
+   "Strong nor'easter threatens floods, high winds and travel disruption through Tuesday",
+   "Serbia votes for president, with the student movement's candidate seen as favorite",
+   "Israel kills Hezbollah's military chief in a strike near Beirut",
+   "US military activity near Cuba sharpens talk of possible action",
+   "PaperCut print servers are under attack, and fixes are not due until Monday evening",
+   "OpenAI says an employee deliberately removed safeguards before its agents strayed",
+   "Check your Home Assistant version: 2026.12.2 fixes critical flaws",
+   "Sheikh Hasina says she will return to Bangladesh on Monday; prosecutors say she will be arrested",
+   "Crowd crushes kill dozens in Nigeria and Cameroon",
+   "Cyberattacks push dozens of Bangladeshi banks to curtail online services",
+   "Z.ai releases the weights of its 754-billion-parameter GLM-5.4",
+   "DeepMind benchmark finds the best agent tested still fails about three tasks in ten",
+   "White House leans on an industry forum as a voluntary AI safety deadline nears",
+   "Neuralink implants the first patient in its pivotal brain-computer interface trial",
+   "Australia braces for a cyclone in the north and catastrophic fire danger in the south",
+   "Windows 11's December update fails to install on some PCs",
+   "Europe's new electric SUVs pass Tesla on range and charging, but US buyers may pay dearly",
+   "DeepMind's interpretability lead resigns and urges slower AI development",
+   "Remote power controller flaws could let outsiders switch equipment on and off",
+   "Solid-state battery maker QuantumScape bets on a design still years from mass production",
+   "A superconducting magnet is being tried as a fuel-free way to steer satellites",
+   "An open-source vehicle tracker sips under 0.2 milliwatts while asleep"
+  ]
+ },
+ {
   "date": "2026-12-26",
   "number": 7,
   "path": "2026/2026-12-26/index.html",
