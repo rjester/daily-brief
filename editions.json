@@ -1,5 +1,36 @@
 [
  {
+  "date": "2026-12-28",
+  "number": 9,
+  "path": "2026/2026-12-28/index.html",
+  "date_long": "Monday, December 28, 2026",
+  "note": "The overnight US strike on Cuba dominates the day, so watch for any Cuban response and for reaction in Washington. On the East Coast, Monday is expected to be the worst day of the nor'easter.",
+  "count": 21,
+  "headlines": [
+   "US strikes Cuban military site in Havana's port",
+   "Nor'easter peaks today with damaging wind and flooding along the East Coast",
+   "Trump will not sign chip export curbs, but says they can proceed",
+   "Congo passes 14,000 confirmed Ebola cases",
+   "Update OpenWrt routers to close a root-access flaw that needs no login",
+   "Sheikh Hasina is denied entry to Bangladesh as violence flares",
+   "Serbia's student movement wins the presidency by a wide margin",
+   "Ukraine says it has struck Russia using only its own missiles",
+   "A run of breaches hits Asia-Pacific as the year ends",
+   "Mistral tells some Vibe users an intruder got into their sandboxes",
+   "Google bars Gemini from helping break widely used encryption",
+   "China's legislature takes up a draft national AI law",
+   "Queensland is spared a cyclone as southern Australia faces extreme fire danger",
+   "Costly memory is squeezing hardware buyers and drawing thieves",
+   "Spacewalkers remove the space station's failed cooling pump",
+   "Armin Ronacher says coding agents have moved the bottleneck off people",
+   "Seeed's cheapest XIAO board costs one dollar",
+   "A London robot maker reports 222,000 factory task runs",
+   "AI agents and 3D printers are turning homes into small factories",
+   "Claude can now build custom phone widgets, slowly",
+   "Congatec's small industrial board is built with EU cyber rules in mind"
+  ]
+ },
+ {
   "date": "2026-12-27",
   "number": 8,
   "path": "2026/2026-12-27/index.html",
