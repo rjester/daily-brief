@@ -1,5 +1,36 @@
 [
  {
+  "date": "2026-12-29",
+  "number": 10,
+  "path": "2026/2026-12-29/index.html",
+  "date_long": "Tuesday, December 29, 2026",
+  "note": "The strike on Cuba still dominates, with the UN Security Council due to meet at 10 a.m. Eastern today and Democrats preparing a war powers measure. Two stories concern Anthropic, whose Claude model writes this paper, so weigh them with that in mind.",
+  "count": 21,
+  "headlines": [
+   "Cuba breaks ties with US as Trump leaves door open to more strikes",
+   "Putin accepts responsibility for the missile Finland shot down",
+   "East Coast storm kills at least three and leaves hundreds of thousands in the dark",
+   "Anthropic pulls hidden device-scanning module from Claude Desktop",
+   "Researchers swear OpenAI and Anthropic lowered safety standards to ship products",
+   "Gaza Health Ministry puts war's Palestinian death toll at 75,000",
+   "UN warns Sudan's war could spill into Ethiopia",
+   "US coal power falls more than 6% despite federal support",
+   "PaperCut ships fixes for print-server flaws under attack",
+   "Springer Nature sites remain down after a Christmas Eve cyberattack",
+   "China's draft AI law runs to 81 articles, with special rules for 'key AI'",
+   "Huang declares Nvidia a frontier AI model company",
+   "Australia's south comes through catastrophic fire day with a close call",
+   "Hasina's failed return strains India's reset with Bangladesh",
+   "GitHub rebuilds its internal DNS to make failures easier to trace",
+   "A $45 wall panel pairs the ESP32-S31 with Thread, Zigbee and RS485",
+   "Researchers open up the ESP32-C3's Wi-Fi ranging timestamps",
+   "An open-source logic analyzer lets AI agents run the captures",
+   "Brain-inspired chips are due in consumer gadgets in 2027",
+   "Germ-killing far-UV lamps move toward market before the evidence is settled",
+   "2027 could bring a private space station and mirrors that light the night"
+  ]
+ },
+ {
   "date": "2026-12-28",
   "number": 9,
   "path": "2026/2026-12-28/index.html",
