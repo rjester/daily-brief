@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-12-31",
+  "number": 12,
+  "path": "2026/2026-12-31/index.html",
+  "date_long": "Thursday, December 31, 2026",
+  "note": "The year closes with a brief truce in Ukraine, fresh fallout from the strikes on Cuba and a dangerous New Year's storm in California. For anyone who looks after software, the item to act on is the new US timetable for retiring widely used elliptic-curve cryptography.",
+  "count": 22,
+  "headlines": [
+   "Trump vows a 'free Cuba' as Havana detains dissidents",
+   "New Year truce takes hold in Ukraine as prisoner exchange continues",
+   "California storm forces first weather postponement of the Rose Parade",
+   "Trump signs a ban on Chinese cars lasting until at least 2042",
+   "US speeds up retirement of P-256 and Ed25519 encryption standards",
+   "Dozens feared dead as avalanche buries a village in Kashmir",
+   "Medicaid work rules start Friday as food aid rolls have already shrunk",
+   "Snap agrees to daily time limits for teens in settlement with states",
+   "Woolworths puts December losses from its cyberattack at A$1 billion",
+   "Google's code theft leaves one question open: whether model weights were taken",
+   "Nvidia grows choosier about backing the cloud firms that rent out its chips",
+   "Update TP-Link Omada controllers to fix a critical remote code flaw",
+   "Fervo brings two more enhanced geothermal units online in Utah",
+   "Drone strike in eastern Sudan kills an Al Jazeera cameraman",
+   "Ladybird, a browser built from scratch, arrives on Windows",
+   "AI agents are gathering far more personal data than earlier tech services",
+   "AI checks of published science are raising more flags than people can easily judge",
+   "Turning medical guidelines into executable rules helps models, but gaps remain",
+   "A $21 DIN-rail relay brings dual-band Wi-Fi and Thread radios to the panel",
+   "Two fusion machines could report major milestones in 2027",
+   "Brain implants are creating a new kind of job: the trainer",
+   "An emulator runs Windows 95 on an ESP32-P4 board"
+  ]
+ },
+ {
   "date": "2026-12-30",
   "number": 11,
   "path": "2026/2026-12-30/index.html",
