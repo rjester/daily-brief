@@ -1,5 +1,37 @@
 [
  {
+  "date": "2027-01-01",
+  "number": 13,
+  "path": "2027/2027-01-01/index.html",
+  "date_long": "Friday, January 1, 2027",
+  "note": "The year opens with a tariff escalation against Canada, new doubts about the case for the Cuba strikes, and a set of laws taking effect today on device age signals and AI. Watch Southern California's flooding and, this afternoon, the scheduled end of the Ukraine truce.",
+  "count": 22,
+  "headlines": [
+   "Doubts grow over Trump's stated grounds for striking Cuba",
+   "Trump raises tariffs on Canadian cars and parts to 35%",
+   "Trump says nothing is imminent against Iran after reports he weighed strikes",
+   "Southern California floods as the strongest storm of the week arrives",
+   "Anthropic says Claude sent chat titles to a fraud-detection vendor",
+   "SpaceX releases Grok 5, closing much of the gap with the leaders",
+   "New York and Colorado AI laws take effect today",
+   "Ukraine truce largely holds as both sides report violations",
+   "Kashmir avalanche: at least 30 bodies recovered, dozens missing",
+   "California's top court blocks Newsom's plan to empty death row by clemency",
+   "California's device age signals take effect today, with Windows details unclear",
+   "Bug report says Codex Desktop uploads code changes with analytics off",
+   "A four-person startup posts a 2.66 trillion-parameter open-weight model",
+   "Home Assistant OS 19.0 arrives with changes to how it runs and writes",
+   "A Linux kernel compiled to WebAssembly draws developers' interest",
+   "Study: shrinking AI agents for small devices can hide serious failures",
+   "Models' reports about their inner states may just echo the prompt",
+   "Britain's old phone network has a month left, and many alarms rely on it",
+   "Coding agents are helping owners revive abandoned smart devices",
+   "MIT uses AI to design better superconductors for fusion magnets",
+   "In Johannesburg, docked drones now answer crime calls",
+   "Ports start preparing for ships that plug in and burn new fuels"
+  ]
+ },
+ {
   "date": "2026-12-31",
   "number": 12,
   "path": "2026/2026-12-31/index.html",
