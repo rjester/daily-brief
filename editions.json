@@ -1,5 +1,36 @@
 [
  {
+  "date": "2027-01-02",
+  "number": 14,
+  "path": "2027/2027-01-02/index.html",
+  "date_long": "Saturday, January 2, 2027",
+  "note": "The resumed war with Iran dominates the day, and many details from the first night are still unconfirmed. Watch the President's news conference scheduled for 9 a.m. Eastern, oil prices when trading reopens Sunday, and the new Congress that is sworn in the same day.",
+  "count": 21,
+  "headlines": [
+   "US and Israel resume the war on Iran with a wave of strikes",
+   "Iran fires back at Israel and Gulf states; one person is killed in Dubai",
+   "Democrats prepare to challenge the war as they take over Congress",
+   "Backdoor found in anacron, a scheduling tool in Debian, Ubuntu and Kali",
+   "California storm pushes the Rose Bowl back to Saturday",
+   "Israeli strikes kill 20 in Gaza as the year begins",
+   "California makes data centers disclose water and power use and pay for grid upgrades",
+   "Ansible Galaxy breach exposed production keys for 19 days",
+   "AI recorder maker Plaud says a hacker accessed customers' recordings",
+   "An old Linux library flaw turns a German error message into a root shell",
+   "A year in review: 2026 was when AI agents became useful",
+   "A new House arrives Sunday with many political first-timers",
+   "A test for hidden bias in models catches some cases and raises many false alarms",
+   "A benchmark auditor is put to its own test and mostly falls short on unseen tasks",
+   "Asking agents to state hypotheses helped some open models, and not others",
+   "An open-source smart candle runs ESPHome over Thread",
+   "Third Reality previews Matter sensors, plugs and hubs for CES",
+   "A suitcase-class satellite will head out alone to watch for solar storms",
+   "Bacteria can reset the daily clocks inside cells, lab tests suggest",
+   "China and the US are now neck and neck on research spending",
+   "A Nordic nRF54L15 board gets its own Zephyr-based Arduino core"
+  ]
+ },
+ {
   "date": "2027-01-01",
   "number": 13,
   "path": "2027/2027-01-01/index.html",
